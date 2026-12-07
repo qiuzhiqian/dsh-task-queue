@@ -1,0 +1,3 @@
+- insert:
+    - id: task-queue
+      name: '@local/dsh-task-queue'

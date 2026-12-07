@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Task queue",
+    "description": "A workspace-level queue for multi-turn tasks across conversations. Open the \"Task queue\" panel in the left sidebar, create a task for a workspace, choose an existing conversation or \"New conversation\", and add up to 10 messages in order. A new batch starts suspended: press \"Start\" beside the workspace title to run it. Each workspace runs one task at a time, sending one message per turn and waiting for the previous turn to finish; different workspaces do not block each other. The panel groups tasks by workspace and shows status, progress, and failure reasons, with start, pause or resume, reorder, edit, delete, and retry. Tasks and progress are stored in this browser, and the queue runs while the page is open: closing the page pauses it and reopening resumes from the last step."
+  }
+}
